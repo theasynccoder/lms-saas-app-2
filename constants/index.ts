@@ -1,3 +1,24 @@
+// Subscription plan limits
+export const SUBSCRIPTION_LIMITS = {
+  free_user: {
+    companions: 1,
+    courses: 0,
+    quizzes: 0,
+    emailSupport: false,
+  },
+  premium: {
+    companions: 5,
+    courses: 7,
+    quizzes: 3,
+    emailSupport: false,
+  },
+  pro: {
+    companions: Infinity,
+    courses: Infinity,
+    quizzes: Infinity,
+    emailSupport: true,
+  },
+};
 export const subjects = [
   "maths",
   "language",

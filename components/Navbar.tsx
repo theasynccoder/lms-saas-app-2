@@ -20,6 +20,34 @@ const Navbar = () => {
             </Link>
             <div className="flex items-center gap-8">
                 <NavItems />
+                {/* Modern UI Buttons for external links with hover effect */}
+                <a href="https://learnai.aftabmadni.me" target="_blank" rel="noopener noreferrer">
+                    <Button
+                        variant="default"
+                        size="lg"
+                        className="shadow-md transition-transform duration-200 hover:scale-105 hover:-translate-y-1 hover:shadow-xl"
+                    >
+                        LearnAI
+                    </Button>
+                </a>
+                <a href="https://edunovaai.aftabmadni.me" target="_blank" rel="noopener noreferrer">
+                    <Button
+                        variant="secondary"
+                        size="lg"
+                        className="shadow-md transition-transform duration-200 hover:scale-105 hover:-translate-y-1 hover:shadow-xl"
+                    >
+                        EdunovaAI
+                    </Button>
+                </a>
+                <a href="https://learnaiquiz.aftabmadni.me" target="_blank" rel="noopener noreferrer">
+                    <Button
+                        variant="outline"
+                        size="lg"
+                        className="shadow-md transition-transform duration-200 hover:scale-105 hover:-translate-y-1 hover:shadow-xl"
+                    >
+                        LearnAI Quiz
+                    </Button>
+                </a>
                 <SignedOut>
                     <SignInButton>
                         <button className="btn-signin">Sign In</button>
@@ -32,5 +60,6 @@ const Navbar = () => {
         </nav>
     )
 }
+import { Button } from "@/components/ui/button";
 
 export default Navbar;

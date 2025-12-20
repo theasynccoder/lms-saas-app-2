@@ -1,3 +1,15 @@
+import { SUBSCRIPTION_LIMITS } from "@/constants";
+// Utility to check if user is within their plan quota
+export function isWithinPlanQuota(planKey: string, type: "companions"|"courses"|"quizzes", currentCount: number): boolean {
+    const limits = SUBSCRIPTION_LIMITS[planKey as keyof typeof SUBSCRIPTION_LIMITS];
+    if (!limits) return false;
+    return currentCount < limits[type];
+}
+
+export function hasEmailSupport(planKey: string): boolean {
+    const limits = SUBSCRIPTION_LIMITS[planKey as keyof typeof SUBSCRIPTION_LIMITS];
+    return !!limits?.emailSupport;
+}
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import { subjectsColors, voices } from "@/constants";
