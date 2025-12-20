@@ -20,6 +20,7 @@ const Navbar = () => {
             </Link>
             <div className="flex items-center gap-8">
                 <NavItems />
+<<<<<<< HEAD
                 {/* Modern UI Buttons for external links with hover effect */}
                 <a href="https://learnai.aftabmadni.me" target="_blank" rel="noopener noreferrer">
                     <Button
@@ -48,6 +49,13 @@ const Navbar = () => {
                         LearnAI Quiz
                     </Button>
                 </a>
+=======
+                <div className="flex items-center gap-3">
+                  <a href="https://learnai.aftabmadni.me" target="_blank" rel="noopener noreferrer" className="modern-navbar-btn">LearnAI</a>
+                  <a href="https://edunovaai.aftabmadni.me" target="_blank" rel="noopener noreferrer" className="modern-navbar-btn">EduNovaAI</a>
+                  <a href="https://learnaiquiz.aftabmadni.me" target="_blank" rel="noopener noreferrer" className="modern-navbar-btn">LearnAI Quiz</a>
+                </div>
+>>>>>>> 37beaa9 (added links to other components and main learn ai)
                 <SignedOut>
                     <SignInButton>
                         <button className="btn-signin">Sign In</button>
