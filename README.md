@@ -17,7 +17,7 @@
 >
 > **Local development only.** The backend has no authentication or rate limiting. Read [Security](#security) before deploying it.
 
-![Algo-Vision visualizer](public/Visualizer.png)
+
 
 ---
 
